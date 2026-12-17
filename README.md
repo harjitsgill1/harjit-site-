@@ -11,6 +11,7 @@ domain through Cloudflare. Pushing to `main` publishes it within a couple of min
 | Spring theme, saved copy | `themes/spring.html` |
 | Election tracker and polls (2026), taken down 2026-11-19 | branch `archive/election-tracker-2026` |
 | How to restore or rebuild the election tracker | `docs/election-tracker-playbook.md` |
+| Sacramento metro concept map (harjitsgill.com/munichtosacramento) | `munichtosacramento/index.html` |
 | Publishing workflow | `.github/workflows/pages.yml` |
 
 ## Working on it with Claude
