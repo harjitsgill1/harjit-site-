@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our vegan dinners</title>
+<meta name="description" content="Vegan, high-protein family dinners from Harjit Singh Gill's kitchen, month by month.">
+<meta name="claude:search" content="A monthly calendar of vegan, high-protein family dinners. Tap a night to open its recipe, copy it, or search by dish or ingredient. Months sit in tabs. Dark green header with a big illustrated soup pot, like a meal-planning wall calendar with a cookbook underneath.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101b15);--ink:light-dark(#16241c,#edf4ee);--mute:light-dark(#54645a,#aebfb3);--line:light-dark(#dbe4dc,#2b3b31);--green:#1c4a34;--gold:#f2b632;--link:light-dark(#1c6a45,#8fd6ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}h1,h2{font-family:"Archivo Black",Inter,sans-serif;font-weight:400}
+a{color:var(--link)}.in{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--green);color:#fff;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end;padding-top:20px}
+.txt{padding-bottom:36px;align-self:center}
+header a{color:#fff;display:inline-block;padding:10px 0;margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,52px)}header p{margin:14px 0 0;max-width:42ch;color:#dcebe0;font-size:17px}
+header svg{display:block;width:100%;max-height:330px}
+@media(max-width:600px){header .in{grid-template-columns:minmax(0,1fr);gap:0}.txt{padding-bottom:12px}header svg{max-height:190px}}
+</style>
+<header><div class="in">
+<div class="txt"><a href="https://harjitsgill.com/">harjitsgill.com</a><h1>Our vegan dinners</h1><p>What our family of four actually cooked: high in protein, low in added sugar, and have enough leftover for lunches. Pick a night and borrow it.</p></div>
+<svg viewBox="0 0 460 330" role="img" aria-label="A yellow soup pot full of carrots, beans and greens">
+<path d="M150 70q-22-22 0-42t0-34M232 60q-22-22 0-42t0-34M314 70q-22-22 0-42t0-34" fill="none" stroke="#3a6b52" stroke-width="10" stroke-linecap="round"/>
+<g fill="#7dbb5a"><path d="M95 150C60 105 85 72 122 80c10-30 58-22 54 12 26 10 22 48-6 62z"/><path d="M290 152c-14-44 14-76 46-62 24-22 62 6 44 38 10 14 0 30-14 30z"/></g>
+<path d="M128 150 118 96M150 150l8-46M330 152l8-46M352 152l14-34" stroke="#4d8a3b" stroke-width="5" stroke-linecap="round"/>
+<g><path d="M196 160 214 78q12-10 24 0l18 82z" fill="#f08a33"/><path d="M238 78l18 82h-20l-10-86z" fill="#d06d1e"/><path d="M206 114h18M202 134h16" stroke="#c9661a" stroke-width="4" stroke-linecap="round"/><path d="M224 74q-20-24-8-42 6 16 10 20 2-18 16-26 0 26-8 48z" fill="#7dbb5a"/></g>
+<ellipse cx="232" cy="160" rx="170" ry="30" fill="#a8432a"/><ellipse cx="232" cy="164" rx="156" ry="22" fill="#d2603a"/>
+<g fill="#fbf3dc"><ellipse cx="130" cy="164" rx="16" ry="9"/><ellipse cx="282" cy="170" rx="16" ry="9"/><ellipse cx="188" cy="174" rx="15" ry="8"/><ellipse cx="344" cy="162" rx="14" ry="8"/></g>
+<g fill="#7dbb5a"><circle cx="160" cy="172" r="7"/><circle cx="312" cy="174" r="7"/><circle cx="238" cy="176" r="7"/></g>
+<path d="M62 160q0 32 170 32t170-32v112q0 58-58 58H120q-58 0-58-58z" fill="#f2b632"/><path d="M402 160v112q0 58-58 58h-70q66-20 70-144 58-8 58-26z" fill="#d5951c"/>
+<path d="M86 200v62" stroke="#ffe08a" stroke-width="10" stroke-linecap="round"/>
+<path d="M62 206H30q-14 0-14 14t14 14h32M402 206h32q14 0 14 14t-14 14h-32" fill="none" stroke="#d5951c" stroke-width="14"/>
+</svg></div></header>
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;padding-block:28px 14px}
+h2{font-size:30px}.bar label{font-weight:600;flex:0 1 300px}
+input{display:block;width:100%;font:16px Inter,sans-serif;min-height:46px;margin-top:4px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+#months{display:flex;flex-wrap:wrap;gap:8px;padding-top:22px}#months[hidden]{display:none}
+#months a{padding:10px 16px;border-radius:10px;border:2px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
+#months a[aria-current]{background:var(--gold);border-color:var(--gold);color:#16241c}
+details{border-top:2px solid var(--line)}#list{border-bottom:2px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:18px 0;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary h3,summary span{grid-column:1}summary h3{font-size:20px}summary:hover h3{text-decoration:underline}
+summary span{color:var(--mute)}.pro{grid-row:1/3;grid-column:2;text-align:right;color:var(--mute);font-size:14px;line-height:1.2}.pro b{display:block;font:400 26px "Archivo Black",sans-serif;color:var(--link)}
+.body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 40px;padding-bottom:30px}
+.tip{grid-column:1/-1;margin:0 0 8px;max-width:70ch}
+.body h4{margin:16px 0 4px;font-size:16px}ul,ol{margin:0;padding-left:22px}li{margin:4px 0}ol li{margin:0 0 10px}
+.src{color:var(--mute);font-size:15px}footer{padding-block:28px 48px;color:var(--mute);font-size:15px}
+@media(max-width:700px){.body{grid-template-columns:minmax(0,1fr)}}
+#cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;list-style:none;padding:0;margin:0}
+#cal li{margin:0}#cal .wd{font-weight:700;color:var(--mute);font-size:14px;padding:4px 2px}
+#cal .c{display:block;height:100%;min-height:104px;padding:8px 10px;border-radius:10px;font-size:14px;line-height:1.3;color:var(--mute);background:light-dark(#f1f5f1,#18261e)}
+#cal .c b{display:block;font:400 18px/1.2 "Archivo Black",sans-serif;margin-bottom:6px}#cal .c i{display:none;font-style:normal}
+#cal a.c{background:var(--green);color:#fff;text-decoration:none;font-weight:600}#cal a.c:hover{background:#28664a}
+#cal .o{background:var(--gold);color:#16241c;font-weight:600}
+.lead{margin:0;padding:28px 0 14px}.bar{padding-top:36px}.bar h2{font-size:24px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;margin-top:14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer}
+@media(max-width:700px){#cal{grid-template-columns:minmax(0,1fr)}#cal .wd,#cal .pad{display:none}#cal .c{min-height:44px;display:grid;grid-template-columns:5em minmax(0,1fr);align-items:center;font-size:16px}#cal .c b{margin:0;font-size:16px}#cal .c i{display:inline}}
+</style>
+<main class="in">
+<nav id="months" aria-label="Months" hidden></nav>
+<h2 class="lead" id="mname">Loading dinners</h2><ul id="cal"></ul>
+<div class="bar"><h2>The recipes</h2><label for="q">Search dishes and ingredients<input id="q" type="search" autocomplete="off"></label></div>
+<div id="list"></div><p id="none" hidden>No recipes match that search.</p>
+</main>
+<footer class="in">Protein is an estimate per serving, so check your own labels. Recipes built on someone else's link to the original.</footer>
+<script>
+{
+/* months.json lists the months, newest first. The page shows the latest 6. Each month is YYYY-MM.json: days (label, recipe id) and recipes. Only add nights that have already happened, with no names, places or appointments. */
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const name=m=>new Date(+m.slice(0,4),+m.slice(5)-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+const card=r=>`<details id="${esc(r.id)}"><summary><h3>${esc(r.title)}</h3><span>Serves ${esc(r.serves)}, ${esc(r.time)}</span>${r.protein?`<div class="pro"><b>${esc(r.protein)} g</b>protein</div>`:''}</summary>
+<div class="body"><p class="tip">${esc(r.note)}</p><div>${r.groups.map(g=>`<h4>${esc(g[0])}</h4><ul>${li(g[1])}</ul>`).join('')}</div><div><h4>Steps</h4><ol>${li(r.steps)}</ol><p class="src">${esc(r.source)}${/^https:/.test(r.url||'')?` <a href="${esc(r.url)}">Original recipe</a>`:''}</p><button type="button" data-copy="${esc(r.id)}">Copy recipe</button></div></div></details>`;
+const grid=(m,days)=>{const y=+m.slice(0,4),mo=+m.slice(5)-1,W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],f=new Date(y,mo,1).getDay(),n=new Date(y,mo+1,0).getDate();
+ let h=W.map(w=>`<li class="wd" aria-hidden="true">${w}</li>`).join('')+'<li class="pad" aria-hidden="true"></li>'.repeat(f);
+ for(let d=1;d<=n;d++){const x=days[d];if(!x){h+=`<li class="pad"><span class="c"><b>${d}</b></span></li>`;continue}
+  const t=`<b><i>${W[(f+d-1)%7]} </i>${d}</b><span>${esc(x[0])}</span>`;h+='<li>'+(x[1]?`<a class="c" href="#${esc(x[1])}">${t}</a>`:`<span class="c${/^Out of office/.test(x[0])?' o':''}">${t}</span>`)+'</li>'}
+ return h};
+const filter=()=>{const q=$('q').value.trim().toLowerCase();let n=0;for(const d of $('list').children){d.hidden=!d.textContent.toLowerCase().includes(q);n+=!d.hidden}$('none').hidden=n>0};
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const boot=async()=>{try{
+ const ms=(await get('months.json')).slice(0,6),all=await Promise.all(ms.map(m=>get(m+'.json')));
+ const show=()=>{const h=location.hash.slice(1);let i=ms.indexOf(h);if(i<0)i=Math.max(0,all.findIndex(a=>a.recipes.some(r=>r.id===h)));
+  $('mname').textContent=name(ms[i]);$('months').hidden=ms.length<2;
+  $('months').innerHTML=ms.map((m,j)=>`<a href="#${esc(m)}"${j===i?' aria-current="true"':''}>${esc(name(m))}</a>`).join('');
+  $('cal').innerHTML=grid(ms[i],all[i].days);$('list').innerHTML=all[i].recipes.map(card).join('');$('q').value='';filter();const d=h&&$(h);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+ $('q').addEventListener('input',filter);addEventListener('hashchange',show);
+ $('cal').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();show()}});
+ $('list').addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const r=all.flatMap(a=>a.recipes).find(r=>r.id===b.dataset.copy);
+  const t=[r.title,'Serves '+r.serves+', '+r.time,'',...r.groups.flatMap(g=>[g[0],...g[1].map(x=>'- '+x),'']),'Steps',...r.steps.map((s,i)=>(i+1)+'. '+s),'',r.source+(r.url?' '+r.url:'')].join('\n');
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Copying didn\u2019t work. Select the text instead.'}});show();
+}catch(e){$('mname').textContent='The recipes didn\u2019t load. Try refreshing.'}};
+boot();
+}
+</script>
+</body>
+</html>
