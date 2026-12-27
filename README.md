@@ -13,7 +13,7 @@ domain through Cloudflare. Pushing to `main` publishes it within a couple of min
 | How to restore or rebuild the election tracker | `docs/election-tracker-playbook.md` |
 | Sacramento metro concept map (harjitsgill.com/munichtosacramento) | `munichtosacramento/index.html` |
 | Vegan dinners calendar (harjitsgill.com/vegan), latest 6 months | `vegan/index.html`; `vegan/months.json` lists months newest first; one `vegan/YYYY-MM.json` per month |
-| Skills shop (harjitsgill.com/skills) | `skills/index.html`, `skills/learning/index.html`, `skills/cooking/index.html` |
+| Skillsmarket (harjitsgill.com/skillsmarket) | `skillsmarket/index.html`, plus one folder per skill: `spelling`, `reading`, `math`, `dinner-planner` |
 | Publishing workflow | `.github/workflows/pages.yml` |
 
 ## Working on it with Claude
