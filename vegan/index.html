@@ -91,7 +91,7 @@ const grid=(m,days)=>{const y=+m.slice(0,4),mo=+m.slice(5)-1,W=['Sun','Mon','Tue
   const t=`<b><i>${W[(f+d-1)%7]} </i>${d}</b><span>${esc(x[0])}</span>`;h+='<li>'+(x[1]?`<a class="c" href="#${esc(x[1])}">${t}</a>`:`<span class="c${/^Out of office/.test(x[0])?' o':''}">${t}</span>`)+'</li>'}
  return h};
 const filter=()=>{const q=$('q').value.trim().toLowerCase();let n=0;for(const d of $('list').children){d.hidden=!d.textContent.toLowerCase().includes(q);n+=!d.hidden}$('none').hidden=n>0};
-const get=f=>fetch(f).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 const boot=async()=>{try{
  const ms=(await get('months.json')).slice(0,6),all=await Promise.all(ms.map(m=>get(m+'.json')));
  const show=()=>{const h=location.hash.slice(1);let i=ms.indexOf(h);if(i<0)i=Math.max(0,all.findIndex(a=>a.recipes.some(r=>r.id===h)));
